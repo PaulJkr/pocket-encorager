@@ -6,6 +6,14 @@
 
 ---
 
+## 🌐 View Live
+
+Check out the live website here:
+
+[👉 View Live](https://pocket-encorager.vercel.app/)
+
+---
+
 ## 🌟 What Is It?
 
 **Pocket Encourager** is a single-file browser game designed to lift your spirits during the day. It features a pixel art character who responds to your care, types out encouraging messages, levels up with you, and fills your screen with stars and sparkles when you need it most.
